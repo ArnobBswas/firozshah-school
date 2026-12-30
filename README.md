@@ -25,4 +25,4 @@ Historical and institutional information requires confirmation.
 The school-building artwork is decorative and does not depict the actual campus.
 
 ## Deployment
-Compatible with GitHub Pages. Configure the final public URL, canonical link, robots.txt and sitemap.xml before search engine submission.
+This static site is published with GitHub Pages. The canonical URL and sitemap.xml are configured for the project site. A repository-level robots.txt is not included because GitHub Pages project sites are served below the host root.
