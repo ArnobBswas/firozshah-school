@@ -1084,3 +1084,210 @@ html[lang="bn"] .admission-info-card p, html[lang="bn"] .admission-history-note,
     font-size: 8px;
   }
 }
+
+
+/* School-name H1: responsive SEO heading */
+.hero h1 { max-width: none; font-size: clamp(34px, 3.7vw, 47px); line-height: 1.12; letter-spacing: -.045em; overflow-wrap: normal; }
+@media (max-width: 820px) { .hero h1 { font-size: clamp(34px, 6vw, 42px); } }
+@media (max-width: 600px) { .hero h1 { font-size: clamp(29px, 8.2vw, 36px); line-height: 1.16; letter-spacing: -.04em; } }
+
+
+/* School archive information cards */
+.notice-record-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:13px; align-items:stretch; }
+.notice-record-card { min-width:0; padding:20px 19px; border:1px solid #e3eaf0; border-radius:13px; background:rgba(255,255,255,.82); }
+.notice-record-card__label { display:block; color:#8292a3; font-size:9px; font-weight:800; letter-spacing:.12em; line-height:1.6; }
+.notice-record-card__value { display:block; margin:12px 0 8px; color:#294a6c; font-size:clamp(25px,2.7vw,34px); font-weight:800; letter-spacing:-.045em; line-height:1.2; overflow-wrap:anywhere; }
+.notice-record-card__value--word { font-size:clamp(16px,1.8vw,21px); letter-spacing:-.02em; }
+.notice-record-card h3 { margin:0 0 7px; color:#344b63; font-size:14px; line-height:1.45; }
+.notice-record-card p { margin:0; color:#788899; font-size:11px; line-height:1.8; }
+.notice-source-note { grid-column:1/-1; margin:2px 0 0; color:#8492a1; font-size:10px; line-height:1.75; }
+@media (max-width:600px) { .notice-record-grid { grid-template-columns:1fr; gap:10px; } .notice-record-card { padding:17px; } .notice-record-card p { font-size:12px; } }
+
+/* School information cards and detailed address */
+.school-facts-section {
+  background: var(--cream);
+}
+.school-facts-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 24px;
+}
+.school-fact-card {
+  display: flex;
+  min-width: 0;
+  min-height: 105px;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  padding: 19px 18px;
+  border: 1px solid #e1e8ee;
+  border-radius: 12px;
+  background: rgba(255,255,255,.86);
+}
+.school-fact-card > span {
+  color: #8291a1;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .11em;
+  line-height: 1.6;
+}
+.school-fact-card > strong {
+  color: #294663;
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.school-contact-item--static {
+  cursor: default;
+  transition: none;
+}
+.school-contact-item--static:hover {
+  border-color: #d5e0e9;
+  transform: none;
+}
+.school-contact-address-detail {
+  display: block;
+  margin-top: 5px;
+  color: #718397;
+  font-size: 12px;
+  line-height: 1.85;
+  overflow-wrap: anywhere;
+}
+html[lang="bn"] .school-fact-card > span {
+  letter-spacing: 0;
+  font-family: var(--bangla);
+  font-size: 11px;
+}
+html[lang="bn"] .school-fact-card > strong,
+html[lang="bn"] .school-contact-address-detail {
+  font-family: var(--bangla);
+}
+html[lang="bn"] .school-contact-address-detail {
+  font-size: 13px;
+}
+@media (max-width: 900px) {
+  .school-facts-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 600px) {
+  .school-facts-section {
+    padding-block: 42px;
+  }
+  .school-facts-grid {
+    grid-template-columns: 1fr;
+    gap: 9px;
+    margin-top: 18px;
+  }
+  .school-fact-card {
+    min-height: 82px;
+    padding: 15px 16px;
+  }
+  .school-fact-card > strong {
+    font-size: 15px;
+  }
+}
+
+
+/* Official school emblem */
+.brand-mark--school {
+  width: 56px;
+  height: 56px;
+  flex: 0 0 56px;
+  overflow: hidden;
+  border: 1px solid #e2e8ef;
+  border-radius: 9px;
+  background: #fff;
+  box-shadow: 0 5px 15px rgba(20,43,73,.10);
+}
+.brand-mark--school img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.brand--footer .brand-mark--school {
+  background: #fff;
+  border-color: rgba(255,255,255,.3);
+}
+
+/* Roxa handwritten signature */
+.developer-signature {
+  display: block;
+  width: 100%;
+  margin: 34px auto 24px;
+  color: #111111;
+  text-align: center;
+  font-family: "Manrope", Arial, sans-serif;
+  font-size: 92px;
+  font-style: normal;
+  font-weight: 800;
+  letter-spacing: -.045em;
+  line-height: 1.15;
+  transform: none;
+}
+.developer-signature__x {
+  display: inline-block;
+  margin-inline: -1px;
+  font-family: "Cambria Math", "STIX Two Math", "Noto Sans Math", serif;
+  font-size: 1.2em;
+  color: #8b5cf6;
+  vertical-align: -0.04em;
+  text-decoration: none;
+
+
+}
+@media (max-width: 600px) {
+  .brand-mark--school {
+    width: 48px;
+    height: 48px;
+    flex-basis: 48px;
+  }
+  .developer-signature {
+    font-size: 72px;
+  }
+}
+
+/* Final Roxa signature — override contact paragraph typography */
+.developer-card p.developer-signature,
+html[lang="bn"] .developer-card p.developer-signature {
+  display: block;
+  width: 100%;
+  margin: 38px auto 26px;
+  color: #111111;
+  text-align: center;
+  font-family: "Manrope", Arial, sans-serif;
+  font-size: 112px;
+  font-style: normal;
+  font-weight: 800;
+  letter-spacing: -.055em;
+  line-height: 1.2;
+  transform: none;
+}
+.developer-card p.developer-signature .developer-signature__x {
+  color: #8b5cf6;
+  font-family: "Cambria Math", "Noto Sans Math", serif;
+  font-size: 1.2em;
+  font-weight: 700;
+  font-style: italic;
+}
+@media (max-width: 600px) {
+  .developer-card p.developer-signature,
+  html[lang="bn"] .developer-card p.developer-signature {
+    font-size: 86px;
+  }
+}
+
+/* Roxa — make mathematical x distinct and bold */
+.developer-card p.developer-signature .developer-signature__x {
+  display: inline-block;
+  margin-inline: .11em;
+  color: #8b5cf6;
+  font-size: 1.2em;
+  font-weight: 900;
+  -webkit-text-stroke: .7px #8b5cf6;
+  vertical-align: -0.02em;
+  transform: scale(1.06);
+}
