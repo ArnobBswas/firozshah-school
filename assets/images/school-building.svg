@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 590" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrated school building</title>
+  <desc id="desc">A welcoming two-storey school building with a central entrance, trees, garden, clouds and a pathway, drawn in a calm navy and soft blue palette.</desc>
+  <defs>
+    <linearGradient id="sky" x1="95" y1="34" x2="608" y2="486" gradientUnits="userSpaceOnUse"><stop stop-color="#F2F6F9"/><stop offset="1" stop-color="#E4EDF3"/></linearGradient>
+    <linearGradient id="front" x1="195" y1="190" x2="534" y2="443" gradientUnits="userSpaceOnUse"><stop stop-color="#FCFDFD"/><stop offset="1" stop-color="#D9E4EC"/></linearGradient>
+    <linearGradient id="roof" x1="170" y1="167" x2="538" y2="211" gradientUnits="userSpaceOnUse"><stop stop-color="#365878"/><stop offset="1" stop-color="#203E60"/></linearGradient>
+    <linearGradient id="door" x1="333" y1="333" x2="394" y2="455" gradientUnits="userSpaceOnUse"><stop stop-color="#456A8B"/><stop offset="1" stop-color="#213F60"/></linearGradient>
+    <filter id="shadow" x="88" y="125" width="553" height="388" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="13"/></filter>
+  </defs>
+  <rect x="14" y="14" width="692" height="548" rx="23" fill="url(#sky)"/>
+  <circle cx="567" cy="105" r="39" fill="#F5E8D7"/>
+  <circle cx="567" cy="105" r="52" stroke="#E6D9C8" stroke-opacity=".55"/>
+  <path d="M88 138c18-18 40-18 58 0m-41-15c10-11 23-11 34 0m420 23c12-12 27-12 39 0m-28-11c7-8 17-8 25 0" stroke="#B9CBD8" stroke-width="3" stroke-linecap="round"/>
+  <path d="M64 457c108-32 201-37 298-28 117 11 198 1 294-20v96H64z" fill="#D6E4DE"/>
+  <path d="M105 466c94-25 177-23 257-15 100 10 169 7 252-12" stroke="#C1D6CD" stroke-width="2"/>
+  <ellipse cx="357" cy="466" rx="258" ry="30" fill="#8199A8" fill-opacity=".15" filter="url(#shadow)"/>
+  <!-- trees -->
+  <path d="M116 397h17v68h-17z" fill="#9B8168"/>
+  <circle cx="124" cy="335" r="44" fill="#AFC9B9"/>
+  <circle cx="95" cy="356" r="27" fill="#BDD4C5"/>
+  <circle cx="151" cy="357" r="31" fill="#9FBEAC"/>
+  <circle cx="105" cy="317" r="18" fill="#C9DCCF"/>
+  <path d="M593 399h17v66h-17z" fill="#9B8168"/>
+  <circle cx="601" cy="339" r="47" fill="#AFC9B9"/>
+  <circle cx="572" cy="360" r="28" fill="#C3D8C9"/>
+  <circle cx="630" cy="361" r="31" fill="#9DBBA9"/>
+  <circle cx="586" cy="317" r="18" fill="#C9DCCF"/>
+  <!-- building shadow and base -->
+  <path d="M163 447h393" stroke="#8FA3B2" stroke-width="3" stroke-linecap="round"/>
+  <path d="m177 206 185-86 185 86v244H177z" fill="url(#front)" stroke="#AFC0CD" stroke-width="2"/>
+  <!-- roof -->
+  <path d="m151 210 211-105 211 105-17 16-194-96-194 96z" fill="url(#roof)"/>
+  <path d="m173 214 189-93 189 93" stroke="#7891A7" stroke-width="2"/>
+  <path d="M188 222h349v17H188z" fill="#D3DFE7" stroke="#AABBC9"/>
+  <!-- upper level -->
+  <path d="M197 245h330v94H197z" fill="#F9FBFC"/>
+  <path d="M197 339h330v7H197z" fill="#CEDBE4"/>
+  <path d="M215 258h62v57h-62zM306 258h62v57h-62zM397 258h62v57h-62z" fill="#9EB8CC" stroke="#718CA5" stroke-width="3"/>
+  <path d="M246 258v57m91-57v57m91-57v57M215 286h62m29 0h62m29 0h62" stroke="#EDF3F7" stroke-width="3"/>
+  <path d="M225 249h42m49 0h42m49 0h42" stroke="#D0DCE5" stroke-width="4" stroke-linecap="round"/>
+  <!-- lower level -->
+  <path d="M197 347h330v99H197z" fill="#EDF2F5"/>
+  <path d="M217 360h62v60h-62zM445 360h62v60h-62z" fill="#A9C0D1" stroke="#7892A8" stroke-width="3"/>
+  <path d="M248 360v60m-31-30h62m197-30v60m-31-30h62" stroke="#F0F5F8" stroke-width="3"/>
+  <!-- entry -->
+  <path d="M322 446V350c0-23 18-41 40-41s40 18 40 41v96z" fill="url(#door)" stroke="#A8BBC9" stroke-width="3"/>
+  <path d="M362 313v133" stroke="#B8C9D5" stroke-width="2"/>
+  <circle cx="350" cy="382" r="3" fill="#EACD9E"/><circle cx="374" cy="382" r="3" fill="#EACD9E"/>
+  <path d="M302 448h120v11H302z" fill="#8EA4B6"/>
+  <path d="M291 459h142l20 13H271z" fill="#BCCBD5"/>
+  <!-- school sign -->
+  <rect x="276" y="185" width="172" height="32" rx="5" fill="#F9FBFC" stroke="#AABCCB" stroke-width="1.5"/>
+  <path d="M289 194h146" stroke="#355979" stroke-width="2" stroke-linecap="round"/>
+  <path d="M310 203h105" stroke="#9AAFC0" stroke-width="2" stroke-linecap="round"/>
+  <!-- pathway -->
+  <path d="M340 459h44l70 103H270z" fill="#C9D5DC"/>
+  <path d="M354 464h16" stroke="#F6F8F9" stroke-width="2" stroke-linecap="round"/>
+  <path d="m344 483 36 0m-48 20h60m-73 21h86" stroke="#AABBC6" stroke-width="2" stroke-linecap="round"/>
+  <!-- shrubs and details -->
+  <path d="M76 463c8-27 37-29 46-4 10-30 41-24 46 4zm432 0c8-27 37-29 46-4 10-30 41-24 46 4z" fill="#83A895"/>
+  <circle cx="89" cy="448" r="4" fill="#D7B891"/><circle cx="151" cy="445" r="4" fill="#D7B891"/><circle cx="537" cy="446" r="4" fill="#D7B891"/><circle cx="600" cy="448" r="4" fill="#D7B891"/>
+  <path d="M154 482c12-13 22-13 34 0m343 0c12-13 22-13 34 0" stroke="#90AFA0" stroke-width="3" stroke-linecap="round"/>
+  <!-- small birds -->
+  <path d="m492 128 9-7 9 7m8-17 7-5 7 5" stroke="#8AA3B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

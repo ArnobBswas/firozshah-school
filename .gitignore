@@ -1,0 +1,18 @@
+# Private project backups and internal documentation
+/backups/
+/docs/
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Dependencies and generated files
+node_modules/
+*.log
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~
